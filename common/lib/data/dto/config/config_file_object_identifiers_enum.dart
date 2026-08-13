@@ -22,6 +22,7 @@ enum ConfigFileObjectIdentifiers {
   heater_bed(null),
   heater_fan(null),
   heater_generic(null),
+  heater_slow(null),
   led(null),
   manual_probe(null),
   motion_report(null),
@@ -52,6 +53,7 @@ enum ConfigFileObjectIdentifiers {
   bool get isHeater => {
         ConfigFileObjectIdentifiers.extruder,
         ConfigFileObjectIdentifiers.heater_generic,
+        ConfigFileObjectIdentifiers.heater_slow,
         ConfigFileObjectIdentifiers.heater_bed
       }.contains(this);
 

@@ -102,7 +102,8 @@ class ConfigFile {
         fans[(cIdentifier!, objectName!)] = ConfigTemperatureFan.fromJson(objectName, jsonChild);
       } else if (cIdentifier == ConfigFileObjectIdentifiers.fan_generic) {
         fans[(cIdentifier!, objectName!)] = ConfigGenericFan.fromJson(objectName, jsonChild);
-      } else if (cIdentifier == ConfigFileObjectIdentifiers.heater_generic) {
+      } else if (cIdentifier == ConfigFileObjectIdentifiers.heater_generic ||
+          cIdentifier == ConfigFileObjectIdentifiers.heater_slow) {
         genericHeaters[objectName!] = ConfigHeaterGeneric.fromJson(objectName, jsonChild);
       } else if (cIdentifier == ConfigFileObjectIdentifiers.bed_screws) {
         configBedScrews = ConfigBedScrews.fromJson(jsonChild);

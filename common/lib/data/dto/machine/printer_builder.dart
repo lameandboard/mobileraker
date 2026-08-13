@@ -57,6 +57,7 @@ final Map<ConfigFileObjectIdentifiers, Function?> _partialUpdateMethodMappings =
   ConfigFileObjectIdentifiers.heater_bed: PrinterBuilder._updateHeaterBed,
   ConfigFileObjectIdentifiers.heater_fan: PrinterBuilder._updateNamedFan,
   ConfigFileObjectIdentifiers.heater_generic: PrinterBuilder._updateGenericHeater,
+  ConfigFileObjectIdentifiers.heater_slow: PrinterBuilder._updateGenericHeater,
   ConfigFileObjectIdentifiers.led: PrinterBuilder._updateLed,
   ConfigFileObjectIdentifiers.manual_probe: PrinterBuilder._updateManualProbe,
   ConfigFileObjectIdentifiers.motion_report: PrinterBuilder._updateMotionReport,
